@@ -1,0 +1,68 @@
+<!-- Agrega bootstrapt a esta pagina -->
+<!-- Usa el boton y el espacio con id="mascotas" para que por medio de un archivo
+JS, cada vez que le des click al boton, aparezca una imagen de una mascota, estas
+imagenes estan contenidas como direcciones texto en un arreglo de JS, asi que usa
+pop() para ir mostrando a todas las mascotas hasta que ya no haya ninguna. -->
+
+<!-- para acomodar las mascotas usa bootstrap, deben salir 3 mascotas en una
+ sola fila la 4 debe aparecer en una segunda fila visual-->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+<!-- barra de navegación -->
+<header>
+    <nav class="navbar bg-black navbar-dark navbar-expand-lg mt-auto">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Macotas</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarText">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Mascotas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Acerca de</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- contenido principal -->
+<main class="flex-grow-1 mt-5">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <button id="" class="btn btn-lg btn-outline-primary">+ Agregar</button>
+            </div>
+        </div>
+        <div class="row" id="mascotas">
+
+        </div>
+    </div>
+</main>
+
+<!-- pie de página -->
+<footer class="footer mt-auto py-3 bg-black">
+    <div class="container text-center text-white">
+        <span>&copy; Derick Lagunes - Todos los derechos reservados</span>
+    </div>
+</footer>
+
+<script src="js/mascotas.js"></script>
+</body>
+</html>
